@@ -1,0 +1,90 @@
+.portfolio-section {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.port{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  
+    font-size: 30px;
+    margin-bottom: 40px;
+    border-color: orange;
+    position: relative;
+
+}
+.port::after{
+      content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background-color: #272727;
+}
+
+.projects-wrapper {
+    display: flex;
+    flex-direction: row;
+    column-gap: 30px;
+    margin-top:50px;
+    justify-content: center;
+
+}
+
+.proj_container {
+    height:340px;
+    width: 340px;
+  background: white;
+  border-style: solid;
+  border-width: 3px;
+}
+.proj_image{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    height: 170px;
+    margin-bottom:20px;
+}
+.proj_title{
+    display: flex;
+    font-size: large;
+    margin-left: 10px
+}
+.proj_description{
+    margin-top: 15px;
+    margin-left: 10px;
+    font-size: small;
+}
+.live{
+    margin-top: 15px;
+    margin-right: 10px;
+    margin-left: 10px;
+    background-color: aqua;
+
+}
+.proj_techs{
+    margin-left:10px;
+    display: flex
+}
+.techs{
+  background-color:  #eee;
+  color: #333;
+  padding: 0.4rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+.view{
+    background-color: darkgray;
+
+} 
